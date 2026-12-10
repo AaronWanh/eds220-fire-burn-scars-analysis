@@ -5,6 +5,8 @@ The goal of this notebook is use the satellite imagery to visualize the regions 
 
 <img width="517" height="386" alt="images" src="https://github.com/user-attachments/assets/4d621ae9-7d96-4fd5-8253-4a7c2230f7d7" />
 
+An aerial photograph of the Eaton Fire burning along the slopes of Mount Wilson on January 8, 2025. Image credit: Matt Muller, USDA Forest Service (2025).
+
 ## Repository Structure:
 
 This repository contains a data folder that holds geopackage files of both perimeters of the Palisades and Eaton fires. It also houses the Landsat 8 satellite data needed to use color imagery to visualize the fire burn scars. However we have a gitignore file to prevent the large dataset from bloating the repository. The main code and graphs are within the Jupyter notebook hwk4-task2-false-color-Wang.ipynb. Finally the README.md file is a summary of what is contained inside the repository and what it accomplishes. 
