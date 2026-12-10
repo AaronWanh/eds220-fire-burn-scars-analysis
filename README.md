@@ -30,3 +30,5 @@ The data is housed in the data folder called 'data' and in order to run the note
 ## Citations:
 * Microsoft planetary computer. (2024). Microsoft.Com. https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
 * Palisades and Eaton dissolved fire perimeters (2025). (2025). Arcgis.Com. https://egis-lacounty.hub.arcgis.com/maps/ad51845ea5fb4eb483bc2a7c38b2370c/about
+* California Department of Forestry and Fire Protection. (2026a, August 6). Eaton fire. https://www.fire.ca.gov/incidents/2025/1/7/eaton-fire
+* California Department of Forestry and Fire Protection. (2026b, April 9). Palisades fire. https://www.fire.ca.gov/incidents/2025/1/7/palisades-fire
